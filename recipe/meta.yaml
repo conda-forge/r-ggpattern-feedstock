@@ -3,7 +3,7 @@
 
 package:
   name: r-ggpattern
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: ab84c5d457e329cecb5e60435d57594cec210c4d70f38c528d2db28b984dd9d5
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
